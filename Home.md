@@ -14,6 +14,7 @@ Página educativa de programación web donde el usuario podrá buscar, valorar, 
  * [BALZA, Juan](https://github.com/JuanBalza)
  * [DIAZ, Dario](https://github.com/dario1595)
  * [LUNA, Juan Eduardo](https://github.com/eduscba)
- *[Moreno, Romeo](https://github.com/romeomoreno)
- *[VERA, Tamara Elizabet](https://github.com/tam-tami)
+* [Moreno, Romeo](https://github.com/romeomoreno)
+* [VERA, Tamara Elizabet](https://github.com/tam-tami)
+
 
