@@ -8,3 +8,12 @@ Página educativa de programación donde el usuario podrá buscar, valorar, apor
 
 [Maquetado del proyecto](https://github.com/aguirre-valeria/full-stack-project/wiki)
 
+INTEGRANTES
+[AGUIRRE, Cintia Valeria Bettiana](https://github.com/aguirre-valeria)
+[APARACIO, Fernando](https://github.com/Aparicio-Fernando)
+[BALZA, Juan](https://github.com/JuanBalza)
+[DIAZ, Dario](https://github.com/dario1595)
+[LUNA, Juan Eduardo](https://github.com/eduscba)
+[Moreno, Romeo](https://github.com/romeomoreno)
+[VERA, Tamara Elizabet](https://github.com/tam-tami)
+
