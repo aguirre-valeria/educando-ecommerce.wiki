@@ -6,5 +6,5 @@ Proyecto Integrador: Educando Ecommerce.
 
 Página educativa de programación donde el usuario podrá buscar, valorar, aportar y comprar cursos y material educativo 
 
-[Proyecto Base](https://github.com/aguirre-valeria/full-stack-project/wiki)
+[Maquetado del proyecto](https://github.com/aguirre-valeria/full-stack-project/wiki)
 
