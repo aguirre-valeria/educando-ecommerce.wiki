@@ -8,9 +8,7 @@ Página educativa de programación web donde el usuario podrá buscar, valorar, 
 
 [Maquetado del proyecto](https://github.com/aguirre-valeria/full-stack-project/wiki)
 
-
-
-* INTEGRANTES
+ INTEGRANTES
  * [AGUIRRE, Cintia Valeria Bettiana](https://github.com/aguirre-valeria)
  * [APARACIO, Fernando](https://github.com/Aparicio-Fernando)
  * [BALZA, Juan](https://github.com/JuanBalza)
