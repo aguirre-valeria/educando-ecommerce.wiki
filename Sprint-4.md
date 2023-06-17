@@ -10,4 +10,6 @@ Reunión : 05/06: Análisis de como serian las posibles implementación para rea
 
 15/06: Se ordena entre los integrantes del grupo a través de un guion para explicar el funcionamiento y división del proyecto realizado.
 
-16/06: Se realizan las grabaciones individuales para después ser procesadas y ordenadas para el video
+16/06: Se realizan las grabaciones individuales para después ser procesadas y ordenadas para el video.
+
+17/06: Se realiza el video para ser presentado y subido en la plataforma del ISPC, y con esto dar por concluido nuestro proyecto
