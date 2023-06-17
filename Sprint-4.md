@@ -9,3 +9,5 @@ Reunión : 05/06: Análisis de como serian las posibles implementación para rea
 14/06: Se implementa con Paypal y funciona todo, se deja implementado con Paypal, quedando el carrito en condiciones para finalizar el proyecto.
 
 15/06: Se ordena entre los integrantes del grupo a través de un guion para explicar el funcionamiento y división del proyecto realizado.
+
+16/06: Se realizan las grabaciones individuales para después ser procesadas y ordenadas para el video
