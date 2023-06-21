@@ -14,3 +14,4 @@ Reunión : 05/06: Análisis de como serian las posibles implementación para rea
 
 17/06: Se realiza el video para ser presentado y subido en la plataforma del ISPC, y con esto dar por concluido nuestro proyecto:
 VIDEO DEMO: https://youtu.be/Bkjflx6rFMw
+SITIO ONLINE: https://ecommerce-educando.web.app/
